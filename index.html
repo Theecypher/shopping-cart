@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mma-shopping-cart</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="header">
+        <div class="flex">
+          <img class="header_image" src="./assets/profile.png" alt="" />
+          <h2 class="logo">GorgFits</h2>
+        </div>
+        <div class="header_images flex">
+          <a href="cart.html">
+            <img
+              class="header_image cart_logo"
+              src="./assets/cart.png"
+              alt=""
+            />
+          </a>
+
+          <div class="search_container">
+            <img
+              class="header_image search"
+              src="./assets/fi_search.png"
+              alt=""
+            />
+
+            <input type="text" class="search_input hide" />
+          </div>
+          <img class="header_image" src="./assets/fi_menu (1).png" alt="" />
+        </div>
+      </div>
+
+      <div class="filter_buttons">
+        <div class="filter_btn">All Items</div>
+
+        <div class="filterDropDown">
+          <div class="filter-option">
+            <label for="allitem">All Items</label>
+            <input id="allitem" value="allitem" type="radio" name="filter" />
+          </div>
+          <div class="filter-option">
+            <label for="menclothing">Men's clothing</label>
+            <input
+              value="menclothing"
+              id="menclothing"
+              name="filter"
+              type="radio"
+            />
+          </div>
+          <!-- <div class="filter-option">
+            <label for="ladies">ladie's clothing</label>
+            <input id="ladies" type="radio" value="ladies" name="filter" />
+          </div> -->
+          <div class="filter-option">
+            <label for="ladies">Ladies' clothing</label>
+            <input id="ladies" type="radio" value="ladies" name="filter" />
+          </div>
+
+          <div class="filter-option">
+            <label for="jewelry">Jewerly</label>
+            <input value="jewelry" id="jewelry" name="filter" type="radio" />
+          </div>
+          <div class="filter-option">
+            <label for="electronics">electronics</label>
+            <input
+              id="electronics"
+              name="filter"
+              type="radio"
+              value="electronics"
+            />
+          </div>
+        </div>
+
+        <!-- <button class="filter_button">All Items</button> -->
+      </div>
+
+      <div class="">
+        <ul class="products"></ul>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding: 0 10px;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+}
+
+.header {
+  display: flex;
+  padding: 20px 0;
+  align-items: center;
+  justify-content: space-between;
+}
+.header_images {
+  gap: 10px;
+}
+
+img {
+  width: 20px;
+  height: 20px;
+}
+
+.logo {
+  font-style: italic;
+  font-size: 15px;
+}
+.cart_logo {
+  display: block;
+}
+
+.filter_btn {
+  padding: 5px 15px;
+  border: 1px solid black;
+  color: black;
+  outline: none;
+  font-size: 16px;
+  border-radius: 8px;
+  margin: 5px;
+  width: 150px;
+}
+
+.filterDropDown {
+  background-color: black;
+  color: white;
+  border-radius: 10px;
+  display: none;
+}
+
+.filter-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  border-bottom: 1px solid #d5d7da;
+  padding: 10px;
+}
+
+.filter-option label {
+  width: 70%;
+  font-size: 20px;
+}
+
+.filter-option input {
+  width: 10px;
+  height: 20px;
+}
+
+.dropDownText {
+  border-bottom: 1px solid #ccc;
+}
+
+.show {
+  display: block;
+}
+
+.product_img {
+  width: 100%;
+  object-fit: cover;
+  height: 300px;
+}
+.product-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex-shrink: none;
+  /* border: 2px solid #ccc; */
+}
+.products {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.product_name {
+  font-size: large;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.add-to-cart-btn {
+  padding: 5px 10px;
+  background-color: green;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  color: white;
+}
+
+.rate-btn {
+  padding: 5px 10px;
+  /* background-color: green; */
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  /* color: white; */
+}
+
+.hide {
+  display: none;
+}
+
+.search_container {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  border: 1px solid black;
+  padding: 5px;
+  border-radius: 8px;
+  transition: all;
+  animation-duration: 300ms;
+}
+
+.search_input {
+  border: none;
+  outline: none;
+}
+
+.button_container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.shopping_cart {
+  margin: 20px 0;
+}
+
+.pricing_box {
+  border: 2px solid green;
+  display: flex;
+  flex-direction: column;
+  margin: 20px 0px;
+  gap: 10px;
+  margin: 15px 0px;
+  padding: 15px;
+}
+
+.pricing {
+  display: flex;
+  justify-content: space-between;
+}
